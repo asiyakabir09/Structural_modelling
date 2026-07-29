@@ -1,0 +1,20 @@
+Command: /home/dvvfirst2/Abubakar_Adam /VERILOG/Structural_modelling/FULL_ADDER/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP1_Full64; Runtime version R-2020.12-SP1_Full64;  Jun 25 17:55 2026
+A B CIN | SUM CARRY
+-------------------
+0 0  0  |  0    0
+0 0  1  |  1    0
+0 1  0  |  1    0
+0 1  1  |  0    1
+1 0  0  |  1    0
+1 0  1  |  0    1
+1 1  0  |  0    1
+1 1  1  |  1    1
+$finish called from file "full_adder_tb.v", line 34.
+$finish at simulation time                   80
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 80
+CPU Time:      0.830 seconds;       Data structure size:   0.0Mb
+Thu Jun 25 17:55:37 2026
